@@ -4,8 +4,8 @@ export const COMPANY_INFO = {
   email: 'ceo@alfatimiyahinternational.com',
   ceoName: 'Syed Hasnain Haider Shah',
   ceoDesignation: 'Chief Executive Officer',
-  logoPath: '/assets/aistudio/alfatimiyah-logo_ef5042f2.png',
-  ceoImagePath: '/assets/aistudio/ceo-picture_7a7e0fe7.jpeg',
+  logoPath: `${import.meta.env.BASE_URL}assets/aistudio/alfatimiyah-logo_ef5042f2.png`,
+  ceoImagePath: `${import.meta.env.BASE_URL}assets/aistudio/ceo-picture_7a7e0fe7.jpeg`,
 } as const;
 
 export interface ServiceItem {
