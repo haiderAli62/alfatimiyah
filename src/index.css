@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #080B18;
+  --color-obsidian-card: #10162A;
+  --color-obsidian-elevated: #151D36;
+  --color-indigo-accent: #6366F1;
+  --color-electric-blue: #3B82F6;
+  --color-cyan-glow: #22D3EE;
+  --color-violet-glow: #A855F7;
+  --color-royal-gold: #D4A843;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #080B18;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #080B18;
+  }
+
+  :focus-visible {
+    outline: 2px solid #22D3EE;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle neural grid background utility */
+.bg-neural-grid {
+  background-image:
+    linear-gradient(to right, rgba(99, 102, 241, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.06) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Futuristic subtle gradient border hairline */
+.futuristic-border {
+  position: relative;
+  background: linear-gradient(180deg, rgba(16, 22, 42, 0.92) 0%, rgba(11, 16, 33, 0.96) 100%);
+  border: 1px solid rgba(99, 102, 241, 0.18);
+  transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.futuristic-border:hover {
+  border-color: rgba(34, 211, 238, 0.42);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
